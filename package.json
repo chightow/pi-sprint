@@ -1,0 +1,38 @@
+{
+	"name": "pi-sprint",
+	"version": "0.1.0",
+	"description": "First-class sprint/ticket management tools for pi, backed by sprint-mcp",
+	"type": "module",
+	"keywords": [
+		"pi-package"
+	],
+	"license": "MIT",
+	"main": "./index.ts",
+	"types": "./index.ts",
+	"files": [
+		"index.ts",
+		"src"
+	],
+	"scripts": {
+		"check": "tsc --noEmit",
+		"test": "vitest run test/integration/",
+		"test:integration": "vitest run test/integration/"
+	},
+	"pi": {
+		"extensions": [
+			"./index.ts"
+		]
+	},
+	"peerDependencies": {
+		"@earendil-works/pi-coding-agent": "*",
+		"typebox": "^1.1.0"
+	},
+	"devDependencies": {
+		"@types/node": "22.15.17",
+		"typescript": "5.8.3",
+		"vitest": "^3.2.6"
+	},
+	"dependencies": {
+		"@modelcontextprotocol/client": "2.0.0-beta.2"
+	}
+}
